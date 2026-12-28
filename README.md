@@ -85,5 +85,5 @@ I am a Product Owner specializing in building **0→1 platforms, AI-driven produ
 I am always keen to discuss Agentic AI, Product-Led Growth, or system design.
 
 -   🌐 [Portfolio Website](https://siddharth-product-portfolio-nine.vercel.app/)
--   💼 [Connect with me on LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE/)
+-   💼 [Connect with me on LinkedIn](https://www.linkedin.com/in/siddharth-agarwal-26091996/)
 -   📧 Reach out via Email: `siddagarwal0996@gmail.com`

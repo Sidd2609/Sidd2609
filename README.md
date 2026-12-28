@@ -74,6 +74,7 @@ I am a Product Owner specializing in building **0→1 platforms, AI-driven produ
 ## 🏆 Academic & Professional Milestones
 
 -   🥇 **Gold Medallist** | MBA in Business Analytics from the Indian Institute of Management (IIM) - Ranchi.
+-   🌟 **Half Yearly Award** | Recognized at Intelliflo for spearheading Agentic AI orchestration and scaling AI products.
 -   🌟 **Shining Star Award** | Recognized at Intelliflo for spearheading PLG and AI-first product initiatives.
 -   🏆 **National PM Winner** | Awarded 2nd Position in the Product Management Challenge ("Improving Instagram Threads") by PM School.
 
